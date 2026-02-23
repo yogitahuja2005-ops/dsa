@@ -120,7 +120,7 @@ void displayA(int st[]){
 if(top_a == -1){
         printf("underflow \n");
 }else{
-	 for(int i = 0;i>=0;i--){
+	 for(int i = top_a;i>=0;i--){
         printf("%d\t",st[i]);
 }
 }
